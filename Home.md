@@ -6,4 +6,4 @@ Welcome to the journal-entries-NeoChamp wiki!
 
 [Racket](https://github.com/CS2613-FA2021/journal-entries-NeoChamp/wiki/Racket-Page)
 
-[Matlab/Octave](https://github.com/CS2613-FA2021/journal-entries-NeoChamp/blob/main/python)
+[Matlab/Octave](https://github.com/CS2613-FA2021/journal-entries-NeoChamp/wiki/Matlab-Octave)
