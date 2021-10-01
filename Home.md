@@ -4,6 +4,6 @@ Welcome to the journal-entries-NeoChamp wiki!
 
 [JavaScript](https://github.com/CS2613-FA2021/journal-entries-NeoChamp/wiki/JavaScript-Page)
 
-[Racket](https://github.com/CS2613-FA2021/journal-entries-NeoChamp/blob/main/python)
+[Racket](https://github.com/CS2613-FA2021/journal-entries-NeoChamp/wiki/Racket-Page)
 
 [Matlab/Octave](https://github.com/CS2613-FA2021/journal-entries-NeoChamp/blob/main/python)
