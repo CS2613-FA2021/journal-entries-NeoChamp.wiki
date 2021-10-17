@@ -7,3 +7,6 @@ links : https://www.w3schools.com/js/js_variables.asp
 https://www.w3schools.com/js/js_const.asp
 https://www.w3schools.com/js/js_let.asp
 https://www.w3schools.com/js/js_datatypes.asp
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array
+https://stackoverflow.com/questions/6341774/keep-track-of-how-much-time-is-spent-showing-certain-elements-on-the-page#:~:text=var%20start%20%3D%20new%20Date()%3B,the%20elapsed%20time%20in%20milliseconds.
